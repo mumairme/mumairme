@@ -15,13 +15,13 @@ I build practical tools, creative technical projects, and coding exercises that 
 
 A Python monitoring tool that tracks public DRAP website updates, classifies discovered links, and generates daily JSON, CSV, DOCX, and PDF reports.
 
+### [Obsidian Progress System](https://github.com/mumairme/obsidian-progress-system)
+
+An Obsidian vault template for daily planning, habit tracking, weekly reviews, and Dataview-powered progress dashboards.
+
 ### Blender Project
 
 A creative 3D project showing visual design, scene building, and technical workflow skills.
-
-### Obsidian Workflow
-
-A knowledge-management setup built around structured notes, organization, and repeatable productivity habits.
 
 ### [Codewars Solutions](https://github.com/mumairme/codewars-solutions)
 
