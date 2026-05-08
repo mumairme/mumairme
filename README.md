@@ -11,9 +11,9 @@ I build practical tools, creative technical projects, and coding exercises that 
 
 ## Featured Work
 
-### [DRAP Daily Update Monitor](https://github.com/mumairme/drap-daily-update-monitor)
+### [Website Data Scraping Monitor](https://github.com/mumairme/drap-daily-update-monitor)
 
-A Python monitoring tool that tracks public DRAP website updates, classifies discovered links, and generates daily JSON, CSV, DOCX, and PDF reports.
+A Python web monitoring and data scraping tool that tracks public website updates, classifies discovered links, and generates daily JSON, CSV, DOCX, and PDF reports.
 
 ### [Obsidian Progress System](https://github.com/mumairme/obsidian-progress-system)
 
