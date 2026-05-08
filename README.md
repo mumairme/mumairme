@@ -11,9 +11,9 @@ I build practical tools, creative technical projects, and coding exercises that 
 
 ## Featured Work
 
-### Data Scraper
+### [DRAP Daily Update Monitor](https://github.com/mumairme/drap-daily-update-monitor)
 
-A practical data collection project focused on extracting structured information from web sources and preparing it for further use.
+A Python monitoring tool that tracks public DRAP website updates, classifies discovered links, and generates daily JSON, CSV, DOCX, and PDF reports.
 
 ### Blender Project
 
@@ -23,9 +23,9 @@ A creative 3D project showing visual design, scene building, and technical workf
 
 A knowledge-management setup built around structured notes, organization, and repeatable productivity habits.
 
-### Reversed Symbol Substitution Decoder
+### [Codewars Solutions](https://github.com/mumairme/codewars-solutions)
 
-A C++ decoding solution for an alien-style symbolic cipher. The solution reverses the message, detects the separator, splits symbol tokens, and maps each token back to English text.
+C++ coding challenge solutions documented with clear explanations, including a reversed symbol substitution decoder that uses string reversal, token parsing, and hash-map based lookup.
 
 ## Skills
 
