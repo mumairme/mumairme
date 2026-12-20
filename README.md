@@ -42,5 +42,5 @@ I am building a stronger public portfolio by documenting my projects clearly, im
 ## Contact
 
 - GitHub: [@mumairme](https://github.com/mumairme)
-- LinkedIn: Add your LinkedIn here
-- Email: Add your email here
+- LinkedIn: https://www.linkedin.com/in/muhammad-umair-a617413a2/
+- Email: umairanjum30507@gmail.com
