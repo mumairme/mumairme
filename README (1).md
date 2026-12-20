@@ -48,3 +48,10 @@ I document how I solve C++ challenges. One example is a decoder that reverses a 
 ## Current Focus
 
 My next project picks up where the Stefanie Foods enquiry form leaves off. I plan to build a dashboard where a sales team can review enquiries, update their status and see which buyers still need a reply. I’ll use sample data to practise backend development and SQL.
+
+## Contact
+
+- GitHub: [@mumairme](https://github.com/mumairme)
+- LinkedIn: https://www.linkedin.com/in/muhammad-umair-a617413a2/
+- Email: umairanjum30507@gmail.com
+
